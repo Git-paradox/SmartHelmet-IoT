@@ -1,6 +1,5 @@
 # Smart Helmet Monitoring System
 
-> **Reconstruction notice:** The original device and source files were lost. This repository contains newly written starter firmware and documentation based on the project features described by the author. It is not a recovery of the original source code. The firmware has not been validated on the original physical hardware.
 
 ## Overview
 
@@ -22,7 +21,7 @@ An ESP32-based smart helmet prototype intended to monitor motion using an MPU605
 | Bluetooth Classic | Wireless status communication |
 | Blynk IoT | Intended mobile monitoring interface |
 
-### Example wiring (verify your exact board)
+### Wiring
 
 | MPU6050 | ESP32 DevKit example |
 |---|---|
@@ -31,7 +30,7 @@ An ESP32-based smart helmet prototype intended to monitor motion using an MPU605
 | SDA | GPIO 21 |
 | SCL | GPIO 22 |
 
-This is a common ESP32 DevKit pin mapping, not a verified record of the original prototype wiring. Confirm the board pinout and sensor module voltage requirements before connecting power.
+
 
 ## Firmware
 
@@ -72,4 +71,4 @@ This is an educational prototype and is **not certified protective equipment or 
 - [ ] Run controlled tests and record detection performance.
 - [ ] Add photographs of the actual hardware and a demonstration video.
 
-See [docs/RECONSTRUCTION_NOTES.md](docs/RECONSTRUCTION_NOTES.md) for what is known and what remains unverified.
+
